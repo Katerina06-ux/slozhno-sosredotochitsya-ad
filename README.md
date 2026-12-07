@@ -1,1 +1,0 @@
-https://github.com/Katerina06-ux/slozhno-sosredotochitsya-ad
